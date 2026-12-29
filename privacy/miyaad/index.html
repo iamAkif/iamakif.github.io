@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10182c">
+
+  <title>Privacy Policy | Miyaad</title>
+
+  <meta name="description" content="Read the Miyaad Privacy Policy to understand how your personal information is stored, protected, and managed.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #0b1222;
+      --surface: #131e33;
+      --surface-light: #192740;
+      --primary: #42d9e8;
+      --text: #edf4ff;
+      --muted: #a0aec4;
+      --border: rgba(255,255,255,0.08);
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .header {
+      padding: 22px 7%;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 23px;
+      font-weight: 750;
+      letter-spacing: -1px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #42d9e8, #5574f7);
+      display: grid;
+      place-items: center;
+      color: #081322;
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .header-link {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px 55px;
+      background:
+        radial-gradient(
+          ellipse at top,
+          rgba(66,217,232,0.12),
+          transparent 65%
+        );
+    }
+
+    .hero-tag {
+      display: inline-block;
+      padding: 6px 15px;
+      border: 1px solid rgba(66,217,232,0.3);
+      border-radius: 30px;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      letter-spacing: -1.8px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 550px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    .updated {
+      margin-top: 22px;
+      color: #8191aa;
+      font-size: 13px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 0 22px 70px;
+    }
+
+    .intro {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 25px;
+      margin-bottom: 24px;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 25px 28px;
+      margin-bottom: 16px;
+      transition: border-color .2s;
+    }
+
+    .section:hover {
+      border-color: rgba(66,217,232,0.35);
+    }
+
+    .section h2 {
+      font-size: 19px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .number {
+      color: var(--primary);
+      font-size: 13px;
+      background: rgba(66,217,232,0.1);
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .section p,
+    .section li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section ul {
+      padding-left: 22px;
+      margin-top: 10px;
+    }
+
+    .section li {
+      margin-bottom: 5px;
+    }
+
+    .section p + p {
+      margin-top: 10px;
+    }
+
+    .contact {
+      text-align: center;
+      padding: 35px 25px;
+      margin-top: 25px;
+      background: linear-gradient(
+        135deg,
+        #162b43,
+        #17243e
+      );
+      border: 1px solid rgba(66,217,232,0.2);
+      border-radius: 20px;
+    }
+
+    .contact h2 {
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .contact-button {
+      display: inline-block;
+      background: var(--primary);
+      color: #071523;
+      padding: 11px 23px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .contact-button:hover {
+      background: #77e9f0;
+      text-decoration: none;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 1px solid var(--border);
+      color: #77869e;
+      font-size: 13px;
+    }
+
+    .footer strong {
+      color: var(--primary);
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding: 16px 20px;
+      }
+
+      .hero {
+        padding: 55px 20px 40px;
+      }
+
+      .section {
+        padding: 20px;
+      }
+
+      .intro {
+        padding: 20px;
+      }
+
+      .section h2 {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="brand-icon">M</div>
+      Miyaad
+    </div>
+    <a class="header-link" href="#contact">Contact Us</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-tag">Your Privacy Matters</div>
+    <h1>Privacy <span>Policy</span></h1>
+    <p>
+      Your personal information deserves protection.
+      Learn how Miyaad collects, uses, stores, and
+      protects your information.
+    </p>
+    <div class="updated">
+      Last updated: December 29, 2026
+    </div>
+  </section>
+
+  <main class="container">
+
+    <div class="intro">
+      <p>
+        Welcome to Miyaad. Miyaad is a personal productivity
+        application that helps you manage bookmarks, private
+        notes, bills, subscriptions, medicines, and reminders.
+        We respect your privacy and are committed to protecting
+        your information. This policy explains our data practices
+        and the choices available to you.
+      </p>
+    </div>
+
+    <section class="section">
+      <h2><span class="number">01</span> Information We Collect</h2>
+      <p>Depending on the features you use, Miyaad may process:</p>
+      <ul>
+        <li>Account information, such as email and authentication identifiers.</li>
+        <li>Bookmarks, website URLs, titles, descriptions, and categories.</li>
+        <li>Private notes and records stored in your Private Vault.</li>
+        <li>Bill names, amounts, due dates, and payment history.</li>
+        <li>Medicine names, dosages, schedules, and dose history.</li>
+        <li>Language, theme, and notification preferences.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">02</span> How We Use Your Information</h2>
+      <p>Information is used to provide Miyaad's functionality, including:</p>
+      <ul>
+        <li>Managing bookmarks and personal records.</li>
+        <li>Tracking bills, subscriptions, and medicine schedules.</li>
+        <li>Sending reminders and notifications.</li>
+        <li>Synchronizing information when cloud services are enabled.</li>
+        <li>Creating encrypted backups and restoring information.</li>
+        <li>Improving application reliability and security.</li>
+      </ul>
+      <p>We do not sell your personal information.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">03</span> Local Storage and Cloud Sync</h2>
+      <p>
+        Miyaad supports local-only usage. Application information
+        is stored in a SQLite database on your device.
+      </p>
+      <p>
+        If you choose cloud services, Miyaad uses Firebase
+        Authentication and Cloud Firestore for account management
+        and synchronization. Cloud synchronization requires an
+        internet connection and appropriate Firebase configuration.
+      </p>
+      <p>
+        Upcoming medicine dose records are generated locally
+        and are not uploaded as part of synchronization.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">04</span> Private Vault and Security</h2>
+      <p>
+        Miyaad provides an optional Private Vault to protect
+        personal records.
+      </p>
+      <ul>
+        <li>AES-256-GCM encryption protects private records.</li>
+        <li>Android Keystore protects encryption keys.</li>
+        <li>Your actual PIN is not stored as plain text.</li>
+        <li>Failed PIN attempts have increasing retry delays.</li>
+        <li>Android screenshot protection is enabled while the vault is open.</li>
+      </ul>
+      <p>
+        Important: Private Vault keys are tied to your device
+        and application installation. Clearing app data,
+        uninstalling the app, or losing the encryption key
+        may make locally encrypted records unrecoverable.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">05</span> Backups and Recovery</h2>
+      <p>
+        Miyaad supports encrypted local backups and optional
+        cloud backups. Backup archives use PBKDF2-HMAC-SHA256
+        and AES-256-GCM encryption.
+      </p>
+      <p>
+        Local backup operations require a recovery passphrase
+        of at least 12 characters. Keep this passphrase safe.
+        We cannot recover an encrypted backup if you lose it.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">06</span> Notifications and Clipboard</h2>
+      <p>
+        Miyaad uses Android notification services to remind you
+        about upcoming bills, subscriptions, and medicine doses.
+      </p>
+      <p>
+        When you explicitly tap Add Bookmark, Miyaad may access
+        the primary clipboard text or URI item to help create
+        a bookmark. Clipboard contents are not continuously
+        monitored in the background.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">07</span> Third-Party Services</h2>
+      <p>Miyaad may use these third-party services:</p>
+      <ul>
+        <li>Google Firebase Authentication.</li>
+        <li>Google Firebase Cloud Firestore.</li>
+        <li>Google Sign-In.</li>
+        <li>Android operating system services.</li>
+        <li>External websites for bookmark metadata retrieval.</li>
+      </ul>
+      <p>
+        External websites may receive technical information,
+        such as your IP address, when Miyaad retrieves their
+        publicly available metadata.
+      </p>
+      <p>
+        Google Privacy Policy:
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          View Policy
+        </a>
+      </p>
+      <p>
+        Firebase Privacy Information:
+        <a href="https://firebase.google.com/support/privacy"
+           target="_blank" rel="noopener noreferrer">
+          View Information
+        </a>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">08</span> Data Sharing</h2>
+      <p>
+        We do not sell or rent your personal information.
+        Information may be processed by the service providers
+        described in this policy when necessary to provide
+        application features.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">09</span> Data Retention and Deletion</h2>
+      <p>
+        Local information remains on your device until you
+        delete it, clear application data, or uninstall Miyaad.
+      </p>
+      <p>
+        Cloud information may remain associated with your
+        account until deletion is completed. Exported backup
+        files must be deleted separately from the location
+        where you stored them.
+      </p>
+      <p>
+        To request deletion of your account and associated
+        cloud information, contact us using the details below.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">10</span> Children's Privacy</h2>
+      <p>
+        Miyaad is a general-purpose productivity application
+        and is not specifically designed for children.
+        We do not knowingly collect children's personal
+        information in violation of applicable laws.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">11</span> Your Privacy Choices</h2>
+      <p>Depending on applicable law, you may have the right to:</p>
+      <ul>
+        <li>Request access to your personal information.</li>
+        <li>Request correction or deletion of information.</li>
+        <li>Export or back up your application data.</li>
+        <li>Choose whether to enable cloud synchronization.</li>
+        <li>Use local-only functionality.</li>
+        <li>Disable notifications through device settings.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">12</span> Policy Updates</h2>
+      <p>
+        We may update this Privacy Policy when application
+        features or data practices change. Updated versions
+        will be published on this page with a revised
+        update date.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">13</span> Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy,
+        your information, or a privacy-related request,
+        please contact us.
+      </p>
+      <p><strong>Application:</strong> Miyaad</p>
+      <p><strong>Developer:</strong> Muhammad Akif</p>
+      <p><strong>Email:</strong> activeakif@gmail.com</p>
+    </section>
+
+    <div class="contact" id="contact">
+      <h2>Your Privacy. Our Priority.</h2>
+      <p>
+        Thank you for trusting Miyaad to organize
+        and manage your everyday life.
+      </p>
+      <a class="contact-button"
+         href="mailto:YOUR_EMAIL@example.com">
+        Contact Miyaad
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    Made with care by <strong>Miyaad</strong>
+    <br>
+    © 2026 Miyaad. All rights reserved.
+  </footer>
+
+</body>
+</html>
